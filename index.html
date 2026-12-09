@@ -211,44 +211,40 @@ h1,h2,h3{line-height:1.08;letter-spacing:-.02em;margin:0;text-wrap:balance}
 <style>
 .foot{background:var(--sage);color:#e7f1ef;padding-block:clamp(36px,5vw,60px);font-size:15px}
 .foot a{color:#fff}
-.foot .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.3fr);gap:clamp(24px,5vw,64px)}
-.foot h2{font-size:18px;font-weight:700;margin:0 0 12px;color:#fff}
+.foot h2{font-size:18px;font-weight:700;margin:0 0 14px;color:#fff}
 .foot ul{list-style:none;margin:0;padding:0}
-.foot li{margin-bottom:6px}
-.logos{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
-.logos li{margin:0}
-.logos a{display:block;font-size:13px;line-height:1.35;text-decoration:none}
+.logos{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(10px,2vw,24px)}
+.logos a{display:block;font-size:14px;line-height:1.35;text-decoration:none}
 .logos a:hover,.logos a:focus-visible{text-decoration:underline}
-.tile{display:flex;align-items:center;justify-content:center;background:#fff;border-radius:10px;height:76px;padding:10px 12px;margin-bottom:8px}
-.tile img{max-height:54px;width:auto;max-width:100%}
-.foot p{margin:12px 0 0}
-.foot .copy{grid-column:1/-1;border-top:1px solid rgba(255,255,255,.2);padding-top:18px;margin:0}
-@media(max-width:760px){.foot .wrap{grid-template-columns:minmax(0,1fr)}}
+.tile{display:flex;align-items:center;justify-content:center;background:#fff;border-radius:12px;height:clamp(72px,11vw,130px);padding:clamp(8px,1.6vw,18px);margin-bottom:10px}
+.tile img{max-height:100%;width:auto;max-width:100%;object-fit:contain}
+.legal{margin-top:clamp(32px,4vw,48px);padding-top:16px;border-top:1px solid rgba(255,255,255,.2);font-size:13px;line-height:1.5;color:rgba(231,241,239,.72)}
+.legal a{color:inherit}
+.legal ul{display:flex;flex-wrap:wrap;gap:2px 18px}
+.legal p{margin:6px 0 0}
+@media(max-width:600px){.logos a{font-size:12px}}
 </style>
 <!-- ===== TEXTE : PIED DE PAGE (liens utiles, mentions légales) ===== -->
 <footer class="foot">
   <div class="wrap">
-    <div>
-      <h2>Liens utiles</h2>
-      <ul class="logos">
-        <li><a href="https://www.cmpwaremme.be/" rel="noopener"><span class="tile"><img src="images/logo-cmpw.png" width="480" height="163" alt=""></span>Centre Médical &amp; Paramédical de Waremme (CMPW)</a></li>
-        <li><a href="https://www.dmguliege.be/" rel="noopener"><span class="tile"><img src="images/logo-uliege-medecine.png" width="360" height="136" alt=""></span>Département de Médecine Générale de l'ULiège</a></li>
-        <li><a href="https://www.smwe.be/" rel="noopener"><span class="tile"><img src="images/logo-smwe.png" width="294" height="140" alt=""></span>Société de Médecine Générale de Waremme et Environs (SMWE)</a></li>
-      </ul>
-    </div>
-    <div>
-      <h2>Mentions légales</h2>
+    <h2>Liens utiles</h2>
+    <ul class="logos">
+      <li><a href="https://www.cmpwaremme.be/" rel="noopener"><span class="tile"><img src="images/logo-cmpw.png" width="480" height="163" alt=""></span>Centre Médical &amp; Paramédical de Waremme (CMPW)</a></li>
+      <li><a href="https://www.dmguliege.be/" rel="noopener"><span class="tile"><img src="images/logo-uliege-medecine.png" width="360" height="136" alt=""></span>Département de Médecine Générale de l'ULiège</a></li>
+      <li><a href="https://www.smwe.be/" rel="noopener"><span class="tile"><img src="images/logo-smwe.png" width="294" height="140" alt=""></span>Société de Médecine Générale de Waremme et Environs (SMWE)</a></li>
+    </ul>
+    <div class="legal" aria-label="Mentions légales">
       <ul>
+        <li><strong>Mentions légales</strong></li>
         <li>Éditeur du site : Trusgnach Laurent</li>
         <li>Adresse : rue des Combattants 6d, 4300 Waremme</li>
-        <li>Numéro d'entreprise (BCE) : <span class="nw">BE 0795.377.828</span></li>
+        <li>BCE : <span class="nw">BE 0795.377.828</span></li>
+        <li>INAMI : <span class="nw">1-0157086-004</span></li>
         <li>E-mail : <a href="mailto:docteur.trusgnach@gmail.com">docteur.trusgnach@gmail.com</a></li>
-        <li>Numéro INAMI : <span class="nw">1-0157086-004</span></li>
         <li>Hébergement : Cloudflare, Inc.</li>
       </ul>
-      <p>Ce site ne collecte aucune donnée personnelle et n'utilise pas de cookies.</p>
+      <p>Ce site ne collecte aucune donnée personnelle et n'utilise pas de cookies. © 2026 Dr Laurent Trusgnach</p>
     </div>
-    <p class="copy">© 2026 Dr Laurent Trusgnach</p>
   </div>
 </footer>
 
