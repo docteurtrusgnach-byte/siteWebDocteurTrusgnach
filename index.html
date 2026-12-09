@@ -10,7 +10,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Dr Laurent Trusgnach</title>
-<meta name="claude:search" content="Site vitrine d'un médecin généraliste à Waremme en trois parties : présentation, organisation (rendez-vous, consultation, honoraires, ordonnances) et accès avec parkings. Une page unique sobre, bandeau des numéros d'urgence en haut, accueil vert sauge avec photo du cabinet, pied de page avec mentions légales. Aussi appelé site de cabinet médical ou page professionnelle de médecin.">
+<meta name="claude:search" content="Site vitrine d'un médecin généraliste à Waremme en quatre parties : présentation, organisation (rendez-vous, consultation, honoraires, ordonnances), garde et urgences, et accès avec parkings. Une page unique sobre, bandeau des numéros d'urgence en haut, accueil vert sauge avec photo du cabinet, pied de page avec mentions légales. Aussi appelé site de cabinet médical ou page professionnelle de médecin.">
 <meta name="description" content="Dr Laurent Trusgnach, médecin généraliste conventionné à Waremme, au Centre Médical & Paramédical de Waremme. Consultations sur rendez-vous, prise de rendez-vous en ligne.">
 <link rel="canonical" href="https://www.docteur-trusgnach.be/">
 <meta property="og:type" content="website">
@@ -71,6 +71,7 @@ h1,h2,h3{line-height:1.08;letter-spacing:-.02em;margin:0;text-wrap:balance}
     <nav class="nav" aria-label="Sections">
       <a href="#presentation">Présentation</a>
       <a href="#organisation">Organisation</a>
+      <a href="#garde">Garde et urgences</a>
       <a href="#acces">Accès</a>
     </nav>
   </div>
@@ -183,6 +184,39 @@ h1,h2,h3{line-height:1.08;letter-spacing:-.02em;margin:0;text-wrap:balance}
 
       <h3>Visites à domicile</h3>
       <p>Je me déplace à domicile uniquement pour les patients qui ne peuvent pas venir au cabinet pour une raison médicale.</p>
+    </div>
+  </div>
+</section>
+
+<style>
+.calls{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;max-width:900px}
+.call{background:var(--tint);border:1px solid var(--line);border-radius:16px;padding:22px 24px}
+.call h3{margin:0 0 6px!important;font-size:19px}
+.call .n{display:inline-block;font-size:clamp(34px,4vw,46px);font-weight:750;line-height:1.05;letter-spacing:-.02em;text-decoration:none;color:var(--ink);margin-bottom:10px;white-space:nowrap}
+.call.vital .n{color:var(--red)}
+.call p{margin:0 0 10px}
+.call p:last-child{margin-bottom:0}
+@media(max-width:760px){.calls{grid-template-columns:minmax(0,1fr)}}
+</style>
+<!-- ===== TEXTE : GARDE ET URGENCES ===== -->
+<section class="sec" id="garde">
+  <div class="wrap">
+    <h2>Garde et urgences</h2>
+    <div class="body">
+      <div class="calls">
+        <div class="call">
+          <h3>Médecin de garde</h3>
+          <a class="n" href="tel:1733">1733</a>
+          <p>En semaine après 18h00 et la nuit, ainsi que les week-ends et les jours fériés, appelez le 1733.</p>
+          <p>Vous serez orienté, sur rendez-vous, vers le poste médical de garde de Waremme (rue de Huy 28C/1), ouvert jusqu'à 22h00. Si nécessaire, un médecin généraliste de garde peut se déplacer à votre domicile.</p>
+          <p><a href="https://www.smwe.be/poste-medical-de-garde" rel="noopener">Horaires et informations sur le poste médical de garde</a></p>
+        </div>
+        <div class="call vital">
+          <h3>Urgence vitale</h3>
+          <a class="n" href="tel:112">112</a>
+          <p>En cas d'urgence vitale, appelez le 112 : une ambulance est envoyée rapidement sur place.</p>
+        </div>
+      </div>
     </div>
   </div>
 </section>
