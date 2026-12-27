@@ -10,7 +10,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Dr Laurent Trusgnach</title>
-<meta name="claude:search" content="Site vitrine d'un médecin généraliste à Waremme en quatre parties : présentation, organisation (rendez-vous, consultation, honoraires, ordonnances), garde et urgences, et accès avec parkings. Une page unique sobre, accueil vert sauge avec photo du cabinet, pied de page avec mentions légales. Aussi appelé site de cabinet médical ou page professionnelle de médecin.">
+<meta name="claude:search" content="Site vitrine d'un médecin généraliste à Waremme en quatre parties : présentation, organisation (rendez-vous, consultation, honoraires, ordonnances), garde et urgences, et accès avec parkings. Une page unique sobre, accueil vert sauge avec portrait du médecin, photos du centre, pied de page avec mentions légales. Aussi appelé site de cabinet médical ou page professionnelle de médecin.">
 <meta name="description" content="Dr Laurent Trusgnach, médecin généraliste conventionné à Waremme, au Centre Médical & Paramédical de Waremme. Consultations sur rendez-vous, prise de rendez-vous en ligne.">
 <link rel="canonical" href="https://www.docteur-trusgnach.be/">
 <meta property="og:type" content="website">
@@ -80,7 +80,9 @@ h1,h2,h3{line-height:1.08;letter-spacing:-.02em;margin:0;text-wrap:balance}
 .facts dd{margin:2px 0 0;font-weight:600;font-size:16px;line-height:1.35;overflow-wrap:anywhere}
 .facts dd a{color:inherit;text-underline-offset:3px}
 .facts dd small{display:block;font-weight:400;font-size:14px;opacity:.85}
-.photo img{width:100%;aspect-ratio:626/520;object-fit:cover;border-radius:18px;box-shadow:0 18px 40px -22px rgba(0,0,0,.55)}
+.photo{width:100%;max-width:440px;justify-self:end}
+.photo img{width:100%;height:auto;aspect-ratio:1000/807;object-fit:cover;border-radius:18px;box-shadow:0 18px 40px -22px rgba(0,0,0,.55)}
+@media(max-width:760px){.photo{justify-self:start;max-width:360px}}
 @media(max-width:760px){.hero .wrap{grid-template-columns:minmax(0,1fr)}}
 </style>
 <!-- ===== TEXTE : ACCUEIL (nom, boutons, secrétariat, adresse) ===== -->
@@ -101,7 +103,7 @@ h1,h2,h3{line-height:1.08;letter-spacing:-.02em;margin:0;text-wrap:balance}
       </dl>
     </div>
     <figure class="photo" style="margin:0">
-      <img src="images/cabinet.jpg" width="626" height="520" alt="Le cabinet de consultation : bureau, table d'examen et mur vert sauge">
+      <img src="images/portrait.jpg" width="1000" height="807" alt="Portrait du Dr Laurent Trusgnach">
     </figure>
   </div>
 </section>
@@ -129,6 +131,11 @@ h1,h2,h3{line-height:1.08;letter-spacing:-.02em;margin:0;text-wrap:balance}
       <p>Ma pratique s'appuie sur les données scientifiques actuelles et les recommandations de bonne pratique. Je prescris un médicament lorsqu'il apporte un bénéfice démontré, et j'évite les traitements superflus, antibiotiques compris.</p>
       <p>Diplômé de l'Université de Liège en 2018, je suis conventionné (sans supplément d'honoraires) et accrédité (formation continue régulière).</p>
       <p>Je suis aussi maître de stage en médecine générale pour l'ULiège et j'enseigne à la Haute École HELMO. J'accueille donc des étudiants et des assistants en médecine générale : l'un d'eux peut assister à votre consultation ou vous recevoir sous ma supervision. Vous pouvez le refuser à tout moment.</p>
+      <div class="gallery">
+        <figure><img src="images/accueil.jpg" width="463" height="750" alt="L'accueil du Centre Médical &amp; Paramédical de Waremme" loading="lazy"><figcaption>L'accueil</figcaption></figure>
+        <figure><img src="images/attente.jpg" width="1000" height="681" alt="La salle d'attente, devant les cabinets de consultation" loading="lazy" style="object-position:58% 50%"><figcaption>La salle d'attente</figcaption></figure>
+        <figure><img src="images/cabinet.jpg" width="626" height="520" alt="Le cabinet de consultation : bureau, table d'examen et mur vert sauge" loading="lazy"><figcaption>Le cabinet de consultation</figcaption></figure>
+      </div>
     </div>
   </div>
 </section>
@@ -202,19 +209,28 @@ h1,h2,h3{line-height:1.08;letter-spacing:-.02em;margin:0;text-wrap:balance}
 </section>
 
 <style>
-.pano{margin:0 0 28px;border-radius:16px;overflow:hidden}
-.pano img{width:100%;aspect-ratio:1600/465;object-fit:cover}
+.duo{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin:0 0 28px}
+.duo figure{margin:0}
+.duo img{width:100%;height:auto;aspect-ratio:1400/714;object-fit:cover;border-radius:14px;display:block}
+.duo figcaption,.gallery figcaption{font-size:14px;color:var(--soft);margin-top:8px}
+.gallery{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin-top:26px;max-width:66ch}
+.gallery figure{margin:0}
+.gallery img{width:100%;height:auto;aspect-ratio:4/5;object-fit:cover;border-radius:12px;display:block}
+@media(max-width:600px){.gallery{grid-template-columns:none;grid-auto-flow:column;grid-auto-columns:70%;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:6px}.gallery figure{scroll-snap-align:start}}
 .warn{border-inline-start:4px solid var(--red);padding:4px 0 4px 14px}
-@media(max-width:760px){.pano img{aspect-ratio:16/9;object-position:47% 50%}}
+@media(max-width:760px){.duo{grid-template-columns:minmax(0,1fr)}}
 </style>
 <!-- ===== TEXTE : ACCÈS ET PARKINGS ===== -->
 <section class="sec" id="acces" style="border-bottom:0">
   <div class="wrap" style="display:block">
     <h2 style="margin-bottom:24px">Accès</h2>
-    <figure class="pano"><img src="images/batiment.jpg" width="1600" height="465" alt="Le rond-point de la rue des Combattants ; le bâtiment du cabinet est encadré en vert, derrière l'arbre"></figure>
+    <div class="duo">
+      <figure><img src="images/facade.jpg" width="1400" height="714" alt="La façade du Centre Médical &amp; Paramédical de Waremme, rue des Combattants" loading="lazy"><figcaption>La façade du centre, rue des Combattants</figcaption></figure>
+      <figure><img src="images/batiment.jpg" width="1600" height="465" alt="Le rond-point de la rue des Combattants ; le bâtiment est encadré en vert, derrière l'arbre" loading="lazy" style="object-position:47% 50%"><figcaption>Depuis le rond-point : le bâtiment est encadré en vert</figcaption></figure>
+    </div>
     <div class="acc">
         <p><strong>Centre Médical &amp; Paramédical de Waremme</strong><br>Rue des Combattants 6d, 4300 Waremme</p>
-        <p>Le bâtiment (encadré en vert sur la photo) se trouve au rond-point de la rue des Combattants, à deux pas de la gare de Waremme.</p>
+        <p>Le centre se trouve au rond-point de la rue des Combattants, à deux pas de la gare de Waremme.</p>
         <p><a href="https://www.google.com/maps/dir/?api=1&amp;destination=Rue%20des%20Combattants%206d,%204300%20Waremme,%20Belgique" rel="noopener">Itinéraire avec Google Maps</a></p>
         <p>Deux parkings gratuits se trouvent à moins d'une minute à pied : le parking de la gare, côté étang, et le parking de la rue de la Tannerie.</p>
         <p class="warn">Accessibilité : parkings adaptés aux personnes à mobilité réduite (PMR). Attention, l'accès au cabinet comporte 4&nbsp;marches.</p>
