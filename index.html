@@ -129,9 +129,9 @@ h1,h2,h3{line-height:1.08;letter-spacing:-.02em;margin:0;text-wrap:balance}
       <p>Diplômé de l'Université de Liège en 2018, je suis conventionné (sans supplément d'honoraires) et accrédité (formation continue régulière).</p>
       <p>Je suis aussi maître de stage en médecine générale pour l'ULiège et j'enseigne à la Haute École HELMO. J'accueille donc des étudiants et des assistants en médecine générale : l'un d'eux peut assister à votre consultation ou vous recevoir sous ma supervision. Vous pouvez le refuser à tout moment.</p>
       <div class="gallery">
-        <figure><img src="images/accueil.jpg" width="1000" height="681" alt="L'accueil du Centre Médical &amp; Paramédical de Waremme" loading="lazy"><figcaption>L'accueil</figcaption></figure>
-        <figure><img src="images/attente.jpg" width="1000" height="681" alt="La salle d'attente, devant les cabinets de consultation" loading="lazy" style="object-position:58% 50%"><figcaption>La salle d'attente</figcaption></figure>
-        <figure><img src="images/cabinet.jpg" width="626" height="520" alt="Le cabinet de consultation : bureau, table d'examen et mur vert sauge" loading="lazy"><figcaption>Un cabinet de consultation</figcaption></figure>
+        <figure><a class="zoom" href="images/accueil.jpg" aria-label="Agrandir la photo"><img src="images/accueil.jpg" width="1000" height="681" alt="L'accueil du Centre Médical &amp; Paramédical de Waremme" loading="lazy"></a><figcaption>L'accueil</figcaption></figure>
+        <figure><a class="zoom" href="images/attente.jpg" aria-label="Agrandir la photo"><img src="images/attente.jpg" width="1000" height="681" alt="La salle d'attente, devant les cabinets de consultation" loading="lazy" style="object-position:58% 50%"></a><figcaption>La salle d'attente</figcaption></figure>
+        <figure><a class="zoom" href="images/cabinet.jpg" aria-label="Agrandir la photo"><img src="images/cabinet.jpg" width="626" height="520" alt="Le cabinet de consultation : bureau, table d'examen et mur vert sauge" loading="lazy"></a><figcaption>Un cabinet de consultation</figcaption></figure>
       </div>
     </div>
   </div>
@@ -152,7 +152,7 @@ h1,h2,h3{line-height:1.08;letter-spacing:-.02em;margin:0;text-wrap:balance}
       <h3>La consultation</h3>
       <p>Une consultation dure habituellement 15 à 20 minutes. Si vous avez plusieurs problèmes à aborder, plusieurs rendez-vous peuvent être nécessaires.</p>
       <p>Tout document médical que je signe (certificat, ordonnance, attestation…) nécessite une consultation. Les certificats délivrés sont toujours rédigés avec exactitude.</p>
-      <p>Mes honoraires suivent les <a href="https://www.inami.fgov.be/fr/theme/honoraires-prix-et-remboursements" rel="noopener">tarifs officiels de l'INAMI</a>. Le tiers payant est appliqué à tous les patients : vous ne payez que la part non remboursée par votre mutuelle.</p>
+      <p>Mes honoraires suivent les tarifs officiels de l'INAMI. Le tiers payant est appliqué à tous les patients : vous ne payez que la part non remboursée par votre mutuelle, soit entre 0 et 6&nbsp;€ pour une consultation en journée.</p>
 
       <h3>En dehors des consultations</h3>
       <p>Pour obtenir vos résultats (prise de sang, imagerie…), contactez-moi de préférence par e-mail, à l'adresse <a href="mailto:docteur.trusgnach@gmail.com">docteur.trusgnach@gmail.com</a>. Si un résultat demande d'en discuter, je vous propose une consultation.</p>
@@ -214,8 +214,8 @@ h1,h2,h3{line-height:1.08;letter-spacing:-.02em;margin:0;text-wrap:balance}
   <div class="wrap" style="display:block">
     <h2 style="margin-bottom:24px">Accès</h2>
     <div class="duo">
-      <figure><img src="images/batiment.jpg" width="1600" height="465" alt="Le rond-point de la rue des Combattants ; le bâtiment est encadré en vert, derrière l'arbre" loading="lazy" style="object-position:47% 50%"><figcaption>Le bâtiment est encadré en vert</figcaption></figure>
-      <figure><img src="images/facade.jpg" width="1400" height="714" alt="La façade du Centre Médical &amp; Paramédical de Waremme, rue des Combattants" loading="lazy"><figcaption>La façade du centre</figcaption></figure>
+      <figure><a class="zoom" href="images/batiment.jpg" aria-label="Agrandir la photo"><img src="images/batiment.jpg" width="1600" height="465" alt="Le rond-point de la rue des Combattants ; le bâtiment est encadré en vert, derrière l'arbre" loading="lazy" style="object-position:47% 50%"></a><figcaption>Le bâtiment est encadré en vert</figcaption></figure>
+      <figure><a class="zoom" href="images/facade.jpg" aria-label="Agrandir la photo"><img src="images/facade.jpg" width="1400" height="714" alt="La façade du Centre Médical &amp; Paramédical de Waremme, rue des Combattants" loading="lazy"></a><figcaption>La façade du centre</figcaption></figure>
     </div>
     <div class="acc">
         <p><strong>Centre Médical &amp; Paramédical de Waremme</strong><br>Rue des Combattants 6d, 4300 Waremme, au rond-point près de la gare. <a href="https://www.google.com/maps/dir/?api=1&amp;destination=Rue%20des%20Combattants%206d,%204300%20Waremme,%20Belgique" rel="noopener">Itinéraire</a></p>
@@ -264,5 +264,36 @@ h1,h2,h3{line-height:1.08;letter-spacing:-.02em;margin:0;text-wrap:balance}
   </div>
 </footer>
 
+<style>
+.zoom{display:block;cursor:zoom-in;border-radius:12px}
+.zoom:focus-visible{outline:3px solid var(--link);outline-offset:3px}
+.lb{border:0;padding:0;background:transparent;max-width:none;max-height:none;width:100%;height:100%}
+.lb::backdrop{background:rgba(8,16,15,.88)}
+.lb[open]{display:flex;align-items:center;justify-content:center}
+.lb img{max-width:min(94vw,1600px);max-height:86vh;width:auto;height:auto;border-radius:10px;box-shadow:0 20px 60px rgba(0,0,0,.5)}
+.lb figure{margin:0;text-align:center}
+.lb figcaption{color:#e7f1ef;font-size:15px;margin-top:12px}
+.lb .x{position:fixed;top:14px;right:14px;width:46px;height:46px;border-radius:50%;border:0;background:rgba(255,255,255,.14);color:#fff;font-size:26px;line-height:1;cursor:pointer}
+.lb .x:hover,.lb .x:focus-visible{background:rgba(255,255,255,.28);outline:none}
+</style>
+<dialog class="lb" id="lb" aria-label="Photo agrandie">
+  <button class="x" type="button" aria-label="Fermer">×</button>
+  <figure><img id="lbimg" alt=""><figcaption id="lbcap"></figcaption></figure>
+</dialog>
+<script>
+{
+  const d=document.getElementById('lb'),im=document.getElementById('lbimg'),cap=document.getElementById('lbcap');
+  if(d&&typeof d.showModal==='function'){
+    document.querySelectorAll('a.zoom').forEach(a=>a.addEventListener('click',e=>{
+      e.preventDefault();
+      const src=a.querySelector('img');
+      im.src=a.getAttribute('href'); im.alt=src?src.alt:'';
+      const fc=a.parentElement.querySelector('figcaption'); cap.textContent=fc?fc.textContent:'';
+      d.showModal();
+    }));
+    d.addEventListener('click',e=>{ if(e.target!==im) d.close(); });
+  }
+}
+</script>
 </body>
 </html>
